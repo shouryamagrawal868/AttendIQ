@@ -1,0 +1,8 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pymongo==4.10.1
+bcrypt==4.2.1
+PyJWT==2.10.1
+python-dotenv==1.0.1
+# Only needed for running the API without a real MongoDB (MONGO_URL=mongomock)
+mongomock==4.3.0
